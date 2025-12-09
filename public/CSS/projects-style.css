@@ -1,0 +1,126 @@
+/* CSS/projects-style.css
+   Page-specific styles for projects.html
+   Keeps all your .project-card markup intact.
+*/
+
+/* Theme variables */
+:root{
+  --primary: #007bff;
+  --accent: #00b4ff;
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --muted: #6b7280;
+  --text: #0b1220;
+  --heading: #111827;
+  --border: rgba(11,21,34,0.06);
+  --radius: 12px;
+  --header-h: 72px;
+  --container: 1100px;
+  --shadow: 0 10px 30px rgba(11,21,34,0.06);
+}
+
+/* dark */
+:root.dark-mode, .dark-mode {
+  --bg: #071023;
+  --surface: #0f1724;
+  --muted: #9aa7b2;
+  --text: #e6f0fb;
+  --heading: #e6f0fb;
+  --border: rgba(255,255,255,0.04);
+  --primary: #60a5fa;
+  --accent: #60a5fa;
+  --shadow: 0 10px 30px rgba(0,0,0,0.24);
+}
+
+/* Reset & layout */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header-h)}
+body{
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;
+  background:var(--bg);
+  color:var(--text);
+  padding-top:var(--header-h);
+  -webkit-font-smoothing:antialiased;
+}
+.container{max-width:var(--container);margin:0 auto;padding:0 18px}
+
+
+/* Mobile nav toggle */
+#nav-toggle{ display:none; background:transparent; border:0; font-size:1.12rem; cursor:pointer; padding:8px; border-radius:8px }
+@media (max-width:820px){
+  #nav-toggle{ display:block }
+  #primary-nav{
+    position: fixed;
+    top: var(--header-h);
+    right: 0;
+    width: 260px;
+    height: calc(100vh - var(--header-h));
+    display: none;
+    flex-direction: column;
+    background: var(--surface);
+    padding: 16px;
+    border-left: 1px solid var(--border);
+    box-shadow: -8px 10px 40px rgba(0,0,0,0.06);
+    overflow:auto;
+  }
+  #primary-nav.open{ display:flex }
+  #primary-nav ul{ flex-direction:column; gap:12px }
+}
+
+/* Theme toggle button */
+#theme-toggle{ border-radius:8px; padding:6px 10px; background:transparent; border:1px solid var(--border); cursor:pointer; font-size:0.95rem; color:var(--text) }
+#theme-toggle:hover{ transform: translateY(-1px) }
+
+/* Main content */
+main{ padding:28px 0 64px }
+.section-title{ font-size:1.6rem; font-weight:700; margin:18px 0 8px; color:var(--heading) }
+.section-intro{ color:var(--muted); margin-bottom:12px }
+
+/* Grid & cards */
+.grid-wrap{ display:grid; gap:16px; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); margin-top:12px; align-items:start }
+.project-card{
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 18px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s;
+  display:flex; flex-direction:column; gap:12px;
+}
+.project-card:hover{ transform: translateY(-6px); box-shadow: 0 22px 46px rgba(11,21,34,0.09); border-color: rgba(11,21,34,0.08) }
+
+.card-head{ display:flex; align-items:center; justify-content:space-between; gap:12px }
+.card-head h3{ margin:0; font-size:1.05rem; color:var(--heading) }
+.proj-desc{ color:var(--muted); line-height:1.35; margin:0 }
+.proj-tech{ margin-top:auto; color:var(--muted); font-size:.92rem }
+
+/* Buttons */
+.btn, .project-btn{
+  display:inline-block; text-decoration:none; font-weight:700;
+  padding:8px 12px; border-radius:8px; border:0; cursor:pointer;
+  background: linear-gradient(90deg,var(--accent), #00b4ff 120%); color:#fff;
+}
+.btn:hover, .project-btn:hover{ transform: translateY(-2px); opacity:.96 }
+
+/* Footer */
+footer{ margin-top:28px; padding:18px 0; color:var(--muted); background:transparent; border-top:1px solid rgba(0,0,0,0.02); text-align:center }
+
+/* small screens tweaks */
+@media (max-width:820px){
+  .card-head{ flex-direction:column; align-items:flex-start; gap:8px }
+  .project-btn{ align-self:flex-start }
+}
+
+/* accessibility helpers */
+.sr-only{ position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden }
+
+/* reveal */
+.hidden-fade{ opacity:0; transform:translateY(18px); transition: opacity .6s ease-out, transform .6s ease-out }
+.show{ opacity:1; transform:translateY(0) }
+/* small override to ensure active style matches header.css (add to end of projects-style.css) */
+header nav#primary-nav a.active,
+header nav.main-nav .nav-link.active {
+  color: #fff !important;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2)) !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08) !important;
+}

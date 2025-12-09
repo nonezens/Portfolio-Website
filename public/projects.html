@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Jonel Ramos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- SEPARATE CSS FILE FOR THIS PAGE -->
+  <link rel="stylesheet" href="CSS/projects-style.css">
+  <link rel="stylesheet" href="CSS/header.css" />     
+</head>
+<body>
+  <!-- Header — now matches index.html header structure (nav-toggle, #primary-nav, theme-toggle) -->
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Jonel Portfolio</a>
+
+      <!-- nav toggle (hamburger) -->
+      <button id="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <!-- primary nav (same id & structure as index) -->
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="https://drive.google.com/file/d/1vRjLysw1hC6tSSRxLjeXw0J51CXtY7Sb/view?usp=drive_link" target="_blank" rel="noopener">Resume</a></li>
+        </ul>
+      </nav>
+
+      <!-- theme toggle (same id/class used in index.js) -->
+      <button id="theme-toggle" aria-label="Toggle dark mode" class="btn small">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="project-gallery">
+      <h2 class="section-title">My Projects</h2>
+      <p class="section-intro">Here is a selection of academic, capstone, and practice projects I have worked on.</p>
+
+      <div class="grid-wrap">
+        <!-- Capstone -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Organic Food Traceability System (Capstone)</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">A capstone project that implements an organic food traceability system using blockchain concepts and QR codes to track products from the source to the consumer.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> PHP, HTML, CSS, JavaScript, SQL, WampServer, QR Code</p>
+        </article>
+
+        <!-- CSS NC II -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Computer Systems Servicing NC II (CSS NC II)</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Completed competencies under TESDA’s Computer Systems Servicing NC II, including computer hardware servicing, LAN cabling, system configuration, and troubleshooting.</p>
+          <p class="proj-tech"><strong>Skills Covered:</strong> PC Assembly, Diagnostics, Network Setup, Cabling, Software Installation</p>
+        </article>
+
+        <!-- Piso WiFi Vendo -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Piso WiFi Vendo Setup & Management using MIKHMON</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Configured, deployed, and managed a functional Piso WiFi Vendo machine. Implemented voucher-based hotspot management using MIKHMON and MikroTik RouterOS.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> MikroTik RouterOS, MIKHMON, Hotspot System, Networking</p>
+        </article>
+
+        <!-- (rest of your project cards) -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>VB.NET Enrollment Management System</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">A Windows-based enrollment management system that handles student records, sections, and basic reporting.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> VB.NET, SQL, Windows Forms</p>
+        </article>
+
+        <article class="project-card">
+          <div class="card-head">
+            <h3>C++ Library System</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">A simple library management console application built in C++ to manage books, borrowing, and returns.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> C++</p>
+        </article>
+
+        <article class="project-card">
+  <div class="card-head">
+    <h3>Android Development</h3>
+    <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+  </div>
+  <p class="proj-desc">Android-based application project designed for mobile UI practice and basic functional development.</p>
+  <p class="proj-tech"><strong>Technologies:</strong> Java, XML, Android Studio</p>
+        </article>
+
+        <!-- Photoshop -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Photoshop Projects</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Photo editing tasks such as posters, labels, banners, and basic retouching for school and personal use.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> Adobe Photoshop</p>
+        </article>
+
+        <!-- PHP Practice -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>PHP Practice Codes</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Practice PHP scripts including login forms, CRUD operations, and backend form handling.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> PHP, MySQL</p>
+        </article>
+
+        <!-- VB.NET Practice -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>VB.NET Code Collection</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">A collection of VB.NET practice codes including forms design, modules, and database connections.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> VB.NET</p>
+        </article>
+
+        <!-- Python Practice -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Python Practice Scripts</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Basic Python exercises including loops, functions, automation, and console applications.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> Python</p>
+        </article>
+
+        <!-- Java Practice -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Java Practice Projects</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Java console programs showcasing OOP fundamentals and basic application logic.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> Java</p>
+        </article>
+
+        <!-- Web Development -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Web Development Projects</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Front-end and simple full-stack web experiments including responsive layouts and UI components.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        </article>
+
+        <!-- C++ Collection -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>C++ Code Collection</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">C++ console programs practicing loops, arrays, functions, and file handling.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> C++</p>
+        </article>
+
+        <!-- Dart Practice -->
+        <article class="project-card">
+          <div class="card-head">
+            <h3>Dart Practice Projects</h3>
+            <a href="https://github.com/nonezens?tab=repositories" class="project-btn btn" target="_blank" rel="noopener">View</a>
+          </div>
+          <p class="proj-desc">Introductory Dart applications focusing on logic, classes, and preparation for Flutter.</p>
+          <p class="proj-tech"><strong>Technologies:</strong> Dart</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year-projects"></span> Jonel Ramos. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- include app.js so the theme toggle and mobile nav behave exactly as index.html does -->
+  <script src="app.js"></script>
+  <script>
+    // footer year
+    document.getElementById('year-projects').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
